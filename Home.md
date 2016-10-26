@@ -1,5 +1,6 @@
 Welcome to the mp3PlayerHome wiki!
 
+# Why this app is made
 This app is created for a home audio system.
 The setup contains a few raspberry pi's that can play audio.
 One pi contains a file server (samba) that stores a lot of albums in mp3 that are owned.
@@ -21,4 +22,6 @@ This makes up forr very convenient searching and playing. It takes only a few cl
 
 This copes with one very big drawback of a player like spotify: how to find the music you are used to, if you cannot recall artist-names or album-names in an instant.
 
-
+# How to use this app
+This app is made primarily for own use. So it still contains ip-adresses etc. of a specific system.
+To be used ip-addresses must be changed to match your own system. And you also have install mopidy and mpd to every client, and on top of that a samba file server with a specific setup to be able to scroll through the files needed.
